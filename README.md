@@ -1,6 +1,6 @@
 # 404: Exit Not Found
 ### *A Procedurally-Generated Dungeon Crawler...under 13 kb*
-### [Demo](https://magic-mayo.github.io/js13k_2020/)
+### [Demo](https://19sean96.github.io/exit-not-found/)
 
 
 ## Legends Tell...
